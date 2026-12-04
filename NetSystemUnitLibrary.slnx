@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="NetSystemUnitLibraryApp/NetSystemUnitLibraryApp.csproj" />
+  <Project Path="UnitAdvanceLibrary/UnitAdvanceLibrary.csproj" />
+  <Project Path="UnitLibrary/UnitLibrary.csproj" />
+</Solution>
